@@ -3,13 +3,15 @@
     "title": "TALOS",
     "dateRange": "October 2026 to Present",
     "bullets": [
-      "agentic assistant for all my data analysis across finances, fitness, and personal wellbeing, as well as my daily news similar to Jarvis"
+      "Agentic Life Tracking OS that optimizes my fitness and nutrition tracking, recruiting, finances, journaling, chess habits, and updates this website all from my phone, integrated into claude"
     ],
     "skills": [
       "agents",
-      "next.js"
+      "next.js",
+      "mcp"
     ],
-    "tags": []
+    "tags": [],
+    "repoUrl": "https://talos-ap6p.vercel.app/tabs/recruiting"
   },
   {
     "title": "Digi",
