@@ -3,7 +3,13 @@
     "title": "TALOS",
     "dateRange": "October 2026 to Present",
     "bullets": [
-      "Agentic Life Tracking OS that optimizes my fitness and nutrition tracking, recruiting, finances, journaling, chess habits, and updates this website all from my phone, integrated into claude"
+      "I built TALOS to make it easier to audit my life while staying intentional about what I pay attention to. The point is to see how I'm doing in the parts of my life that matter to me and leave room to be a person. The goals and the motivation are yours. TALOS helps you keep a record you can come back to.",
+      "Setting seasonal goals taught me to focus on a few areas at a time and build systems I could follow even on days I didn't feel particularly motivated. That took enough self-awareness to decide what was worth tracking, look back at what I'd actually done, and adjust when something wasn't working.",
+      "Once those systems started helping me get the outcomes I wanted, keeping up with the tracking itself became a chore. Recruiting lived in a spreadsheet and my résumés lived in Overleaf. Weight, seasonal goals, and LeetCode were all in Notes. I logged calories in a Gemini chat that would forget a food I'd eaten two weeks earlier and say things like, ‘Eating this cookie is a masterclass in cutting!’",
+      "Even typing out an entry started to feel like work. That's why TALOS has Chat. I wanted to send something as short as ‘168.4,’ ‘chipotle bowl,’ or ‘applied to Stripe’ and get on with my day. When I sit down to review a season, I can spend that time reflecting on what happened and what I want to change.",
+      "TALOS is a phone-first web app you can add to your home screen. It's in a small invite-only beta, and each person has their own account and tracking history. Home shows your trackers and their stats. You can rearrange the cards, move occasional trackers into Once in a while, and hide trackers while keeping their history.",
+      "Chat can route a short message to the right tracker. When something needs clarification, Chat asks you to confirm or fill it in. Food estimates are shown as a range for you to review. You can undo saves, log by hand in any tracker, or type EOD in Chat to start your end-of-day questions.",
+      "The Claude connector can log entries and pull up summaries, and the Chrome extension can save job postings. The owner also has Watch for outside feeds, Finances for checking and spending, Gmail-based application updates, and Calendar logging. Settings is where you manage trackers, targets, reminders, setup, exports, and feedback."
     ],
     "skills": [
       "agents",
